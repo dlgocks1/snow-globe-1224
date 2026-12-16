@@ -2,48 +2,24 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#0b1d1a">
-  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
   <meta name="referrer" content="no-referrer">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="크리스마스 선물">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
   <title>크리스마스 선물</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l4.2 9.6 10.4 1-7.9 6.9 2.4 10.2L16 24.2 6.9 29.7l2.4-10.2-7.9-6.9 10.4-1z' fill='%23e8c26a'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <script type="module" crossorigin src="./assets/index-Dogrm0b3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BSAx4d_V.css">
 </head>
 <body>
-  <div class="sky" aria-hidden="true"><span class="moon"></span></div>
-  <canvas id="snow" aria-hidden="true"></canvas>
-
-  <main id="app">
-    <section id="gate" class="gate" aria-labelledby="gate-title">
-      <form id="gate-form" class="gate-card" novalidate autocomplete="off">
-        <svg class="gate-star" viewBox="-20 -20 40 40" aria-hidden="true" focusable="false"><path id="gate-star-path" fill="#f3d58a" stroke="#c9973a" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        <h1 id="gate-title"><span class="t-small">해찬이의</span> <span class="t-big">크리스마스 선물</span></h1>
-        <p class="gate-lead">당신은 누구입니까??</p>
-        <label class="field">
-          <span>이름</span>
-          <input id="gate-name" name="name" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next">
-        </label>
-        <label class="field">
-          <span>생일 (월, 일)</span>
-          <input id="gate-birthday" name="birthday" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="예) 0315" enterkeyhint="go">
-        </label>
-        <p id="gate-msg" class="gate-msg" role="alert"></p>
-        <button class="btn btn-primary" type="submit">들어가기</button>
-      </form>
-      <noscript><p class="gate-msg">이 페이지는 자바스크립트가 켜져 있어야 열려요.</p></noscript>
-    </section>
-
-    <div id="board" hidden inert></div>
-  </main>
-
-  <dialog id="stage" aria-labelledby="stage-title"></dialog>
-
-  <aside id="debug" class="debug" hidden></aside>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-
-  <script src="game.js"></script>
-  <script src="art.js"></script>
-  <script src="boot.js"></script>
+  <div id="root"></div>
+  <noscript><p style="color:#fbf2dc;padding:24px;font-family:sans-serif">이 페이지는 자바스크립트가 켜져 있어야 열려요.</p></noscript>
 </body>
 </html>
