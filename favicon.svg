@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><radialGradient id="bg" cx="50%" cy="28%" r="85%"><stop offset="0" stop-color="#1f5444"/><stop offset="1" stop-color="#0a1b1a"/></radialGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec3a55"/><stop offset="1" stop-color="#a8162f"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#bg)"/>
+<g fill="#fff6dc" opacity=".85"><circle cx="9" cy="11" r="1.1"/><circle cx="20" cy="6" r=".8"/><circle cx="56" cy="50" r="1"/><circle cx="7" cy="33" r=".8"/></g>
+<path d="M12 46 C13 30 21 17 35 13 C45 10.5 53 15 55.5 25 C51 21 45.5 20.5 41.5 24 C36 29 34.5 37 34.5 46 Z" fill="url(#red)"/>
+<path d="M35 13 C45 10.5 53 15 55.5 25 C51 21 45.5 20.5 41.5 24 C40 21 38 16 35 13 Z" fill="#000" opacity=".14"/>
+<rect x="8" y="42" width="42" height="12" rx="6" fill="#fbf2dc"/>
+<circle cx="55" cy="27" r="6.5" fill="#fbf2dc"/>
+<circle cx="53.4" cy="25.2" r="2.4" fill="#fff"/>
+<path d="M50 9 l1.3 3 3 .3-2.3 2 .7 3-2.7-1.6-2.7 1.6.7-3-2.3-2 3-.3z" fill="#f3d58a"/></svg>
